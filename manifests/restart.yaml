@@ -1,103 +1,213 @@
 format: yamanifest
 version: 1.0
 ---
-work/atmosphere/restart.mio.river:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/atmosphere/restart.mio.river
-  hashes:
-    binhash: 6a8e0a049e515fb563b5cd96db8ec854
-    md5: 8b9fc10a53865d98a9a7cac828c92fad
 work/atmosphere/restart_dump.astart:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/atmosphere/restart_dump.astart
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/atmosphere/restart_dump.astart
   hashes:
-    binhash: ee61fdc7b3918f3f7d40c84f7078d172
-    md5: 8b9fc10a53865d98a9a7cac828c92fad
+    binhash: 065f679758bf0246f55f6122792e7808
+    md5: 62b2cc3630821ad3c434e0bbac7009ad
 work/atmosphere/um.res.yaml:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/atmosphere/um.res.yaml
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/atmosphere/um.res.yaml
   hashes:
-    binhash: 74a7651eaaa2847e7f56bdaccac59a57
-    md5: 8befeeca187905b32c0f172ebd997460
+    binhash: 0d847761be7e05d13b2cb68e42ccf91e
+    md5: abfee75ff02845ca223fa7d8f4f008a5
 work/coupler/a2i.nc:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/coupler/a2i.nc
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/coupler/a2i.nc
   hashes:
-    binhash: 77aeac5c62ccf080da38b8396e991ed7
-    md5: ec77628ecabe7a23436ab74ae669864d
+    binhash: d1404e82207897b3c21964d2eba56959
+    md5: 3e9cb6d1eaa61ad3d7c15559e15af28a
 work/coupler/i2a.nc:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/coupler/i2a.nc
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/coupler/i2a.nc
   hashes:
-    binhash: 2df1b6f8e6f9160efb8a0466ebe3cad5
-    md5: 904eb93929d0effd3a4060480d38b166
+    binhash: 077affd2da68681bd379300a4221f1fa
+    md5: d5c0d67184558dd003e0aa181c2d7857
 work/coupler/o2i.nc:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/coupler/o2i.nc
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/coupler/o2i.nc
   hashes:
-    binhash: a6d948bbb20db8b65092b142fbb03092
-    md5: 766acd657090e7bc8ed68177201eff9f
+    binhash: 8e8655812b633ca77cd847412ff78555
+    md5: fa8212c005cf41d60e4d59f7df096e2a
 work/ice/RESTART/cice_in.nml:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/cice_in.nml
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/cice_in.nml
   hashes:
-    binhash: 66b9d3d69bf662a6e2c395677aa0b989
-    md5: 1576287c82da88ffc4752430100f848e
+    binhash: 419ec41b02f09495e90cfb6a126b2170
+    md5: 1b1f9bc728b86067dbe19db0016e7fe3
 work/ice/RESTART/ice.restart_file:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/ice.restart_file
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/ice.restart_file
   hashes:
-    binhash: c8a95048b89b040fa729547dc0794e21
-    md5: 6f8af1593afd7333af54001195e7464f
-work/ice/RESTART/iced.01010101:
+    binhash: 92dc877a91b1b88792e9877680c63a13
+    md5: dcf29a090e7b616ae96ec5c844f1a208
+work/ice/RESTART/iced.01010201:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/iced.01010101
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010201
   hashes:
-    binhash: e6f1d3668babe89d0295b47aa298bee6
-    md5: d773cba33e28e1a836658c0709c64830
-work/ice/RESTART/iced.10101:
+    binhash: 40e2f436a124ca7d3bc0a07aae5b5fc9
+    md5: a68be9bf085b6e2358a29638a43bc93f
+work/ice/RESTART/iced.01010301:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/iced.10101
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010301
   hashes:
-    binhash: 54b9635776d8aed4d64d3387ce14cfce
-    md5: d773cba33e28e1a836658c0709c64830
+    binhash: 626351df25f8ce9a336092dc25da5abe
+    md5: 8f75cd255ee6c097b1fb92f39972ec65
+work/ice/RESTART/iced.01010401:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010401
+  hashes:
+    binhash: a110127557f8ec813b3143fda018c79c
+    md5: 7d555a2b21756ef2a1b3c596048c4fd0
+work/ice/RESTART/iced.01010501:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010501
+  hashes:
+    binhash: 905a685389391172788ff6adf8e5baca
+    md5: 9a6601baabc674a527abde0641cc42a7
+work/ice/RESTART/iced.01010601:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010601
+  hashes:
+    binhash: 4c9767dff2c54b5ac2ab11ffa64aad17
+    md5: b04ab79a2ce71afcb130304e6e58d7fe
+work/ice/RESTART/iced.01010701:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010701
+  hashes:
+    binhash: 6724e6c3004cd565cdec89cd9cbdf2d0
+    md5: a189500a0ca45c10fdf5bb2a0517a761
+work/ice/RESTART/iced.01010801:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010801
+  hashes:
+    binhash: a194485e252e571a23361cb228549357
+    md5: 4312bcc05693a9c1d6ba8ee08abc6c29
+work/ice/RESTART/iced.01010901:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01010901
+  hashes:
+    binhash: 6939c3298faa9308107130104bb06267
+    md5: d0689fa7f5dca999286f06ae59a17fec
+work/ice/RESTART/iced.01011001:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01011001
+  hashes:
+    binhash: ff284087be85666a1a65d52882fc9c3a
+    md5: f07b8b44164ce931f43a49a7d7fb5780
+work/ice/RESTART/iced.01011101:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01011101
+  hashes:
+    binhash: 715d69ed9aca23b40f1ad0abbaa9da99
+    md5: 7587faf720fd1ea7e159e63f4ed38e14
+work/ice/RESTART/iced.01011201:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01011201
+  hashes:
+    binhash: f846252eb70aaef6994f32167f471d05
+    md5: 998981d5b25cf9ac4631a1635d942f06
+work/ice/RESTART/iced.01020101:
+  copy: true
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/iced.01020101
+  hashes:
+    binhash: 265554dcd097fca122c06a80adf9a96e
+    md5: cef29eb787957a4cd424fb2efd59bb61
 work/ice/RESTART/input_ice.nml:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/input_ice.nml
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/input_ice.nml
   hashes:
-    binhash: 6cc3cd80f5265982fc066113853daf7e
+    binhash: 4d48c8429c38e5104d93f3d8195aeacd
     md5: e2d6d0541795dd3eeae54cda28ecba96
 work/ice/RESTART/mice.nc:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/mice.nc
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/mice.nc
   hashes:
-    binhash: 46c0755c3c8fe2af5406425065917669
-    md5: 3d66164c7bd4833cbd974716d0a7abb3
+    binhash: 05f8b42dfefa2d40a2155a4e12b0b5be
+    md5: 3c9b59b9e12eec729f87607cde778946
 work/ice/RESTART/restart_date.nml:
   copy: true
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ice/restart_date.nml
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ice/restart_date.nml
   hashes:
-    binhash: ac7ec8f36fd5f616e120da497f708774
-    md5: 2d038e6bc9652f7511af6f8ce26c3251
-work/ocean/INPUT/bak.ocean_temp_salt.res.nc:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ocean/bak.ocean_temp_salt.res.nc
+    binhash: 3f006eeaa4ffa45f0ddb068cda991293
+    md5: edee794ccd8e3f87f00a0b1b27eaa035
+work/ocean/INPUT/ocean_age.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_age.res.nc
   hashes:
-    binhash: 5733baf54464371ef4b9c6a6d951a167
-    md5: 7e5b7b25b2e745e16517c47c0c2cef9b
-work/ocean/INPUT/csiro_bgc.res.nc:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ocean/csiro_bgc.res.nc
+    binhash: 1b3ecb176b0e327f19d8ee55ad406e1c
+    md5: 0ed7c728ae72ebd0d257ac37b9807316
+work/ocean/INPUT/ocean_barotropic.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_barotropic.res.nc
   hashes:
-    binhash: 9d189ba5da0beab2c25bb134e3a862f5
-    md5: 0495073a5249e59bf6fcc5f558790dec
-work/ocean/INPUT/csiro_bgc_sediment.res.nc:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ocean/csiro_bgc_sediment.res.nc
+    binhash: c073a75bfbabd854282f75a289bff610
+    md5: 070b74f9a06eff2e03f0051b000421cf
+work/ocean/INPUT/ocean_bih_friction.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_bih_friction.res.nc
   hashes:
-    binhash: 15aa88b2647f82e5cdf4e90afbd16074
-    md5: 249aa5b44f6d9482bb0683a45763b72c
+    binhash: 1d731911993aac7126d7527a4d0d03a1
+    md5: d940cd0bf2cc1311596bdc24641f7707
+work/ocean/INPUT/ocean_density.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_density.res.nc
+  hashes:
+    binhash: 39afabeb74fbb11fb813f238286e4d9f
+    md5: 2d2fb437b9ef35a689e449ca6696b811
+work/ocean/INPUT/ocean_frazil.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_frazil.res.nc
+  hashes:
+    binhash: bd879316d1b9a2d4162fc98b657a7549
+    md5: 16f089820d69de56eb37f188a9a9b929
+work/ocean/INPUT/ocean_lap_friction.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_lap_friction.res.nc
+  hashes:
+    binhash: a7e6f0288d1dfb8804f12b17e87c3ebf
+    md5: cbd46e51e888a3210dffb24803a2bf16
+work/ocean/INPUT/ocean_neutral.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_neutral.res.nc
+  hashes:
+    binhash: e684ccdc998456d7ae7b6d1fe0c64467
+    md5: 9a0c1d9106e8f2cf8ea3f29562cb12b8
+work/ocean/INPUT/ocean_pot_temp.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_pot_temp.res.nc
+  hashes:
+    binhash: 1ced318f99ef48fe64f405c373887e38
+    md5: cf6d3df222436bcd555f1476c962f1f4
+work/ocean/INPUT/ocean_sbc.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_sbc.res.nc
+  hashes:
+    binhash: 33ee094fcdbffb0ce65d7f3edb085459
+    md5: dc3f1fd9f7f673f387aa18fc45a0c0fa
+work/ocean/INPUT/ocean_sigma_transport.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_sigma_transport.res.nc
+  hashes:
+    binhash: 58c5e5d7cdc8b2379282e4e65b22fbe2
+    md5: 16ff677a92f24f642b142fdf7cdb950a
 work/ocean/INPUT/ocean_solo.res:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ocean/ocean_solo.res
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_solo.res
   hashes:
-    binhash: bf1e2afe7d87966bd18b95d05f90958e
-    md5: 4f2e945cebd878e006a2e961bef57ff1
+    binhash: 690fb5e5c53bb0b31ea32816987a1282
+    md5: 8d4e23016bb1417bee2e55f363c7d6fa
 work/ocean/INPUT/ocean_temp_salt.res.nc:
-  fullpath: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2/ocean/ocean_temp_salt.res.nc
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_temp_salt.res.nc
   hashes:
-    binhash: fc3bce4548b3cf93f222efb272a326f8
-    md5: b0f21822989db050ff9cae9b5c17592c
+    binhash: b05a4b5eb4e33985bdc6432eae79e1c1
+    md5: 9c7483debfcaa4b106dad305c811fe64
+work/ocean/INPUT/ocean_thickness.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_thickness.res.nc
+  hashes:
+    binhash: 7b1e056f8c01d5eac7c09b9f1da8d6b9
+    md5: 6e3818226320d86a2d95b567618ecf31
+work/ocean/INPUT/ocean_tracer.res:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_tracer.res
+  hashes:
+    binhash: 4cdb5422addfb5125207c62586e958a5
+    md5: 81d20b3d4dd6a3675818987a68041920
+work/ocean/INPUT/ocean_velocity.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_velocity.res.nc
+  hashes:
+    binhash: 68d090d2c67c33791d4835029f5e10c7
+    md5: fcbe2095ce37e556e5a7ed6e3e1fd052
+work/ocean/INPUT/ocean_velocity_advection.res.nc:
+  fullpath: /scratch/y99/dkh157/access-esm/archive/esm_b21_c2_p2/restart000/ocean/ocean_velocity_advection.res.nc
+  hashes:
+    binhash: ed2d3238c76c08d62aef4f6ab8597855
+    md5: a88e6c507a92dda1cd22a54e7025a287
