@@ -1,0 +1,65 @@
+jobname: esm_b21_c2_p2
+queue: normal
+walltime: 02:00:00
+#qsub_flags: '-j oe'
+
+# note: if laboratory is relative path, it is relative to /scratch/$PROJECT/$USER
+laboratory: access-esm
+model: access
+
+submodels:
+    - name: atmosphere
+      model: um
+      ncpus: 192
+      exe: /g/data/access/payu/access-esm/bin/coe/um7.3x
+      input:
+        - /g/data/y99/dkh157/access_esm/input/esm_b21_c3/atmosphere
+        - /g/data/y99/dkh157/access_esm/input/esm_b21_c3/start_dump
+
+    - name: ocean
+      model: mom
+      ncpus: 180
+      exe: /g/data/access/payu/access-esm/bin/coe/mom5xx
+      input:
+        - /g/data/y99/dkh157/access_esm/input/esm_b21_c3/ocean/common
+        - /g/data/y99/dkh157/access_esm/input/esm_b21_c3/ocean/pre-industrial
+
+    - name: ice
+      model: cice
+      ncpus: 12
+      exe: /g/data/access/payu/access-esm/bin/coe/cicexx
+      input:
+        - /g/data/y99/dkh157/access_esm/input/esm_b21_c3/ice
+
+    - name: coupler
+      model: oasis
+      ncpus: 0
+      input:
+        - /g/data/y99/dkh157/access_esm/input/esm_b21_c3/coupler
+
+collate:
+   exe: /g/data/access/payu/access-esm/bin/mppnccombine
+   restart: true
+   mem: 4GB
+
+restart: /g/data/y99/dkh157/access_esm/restart/esm_b21_c2_p2
+
+calendar:
+    start:
+        year: 1
+        month: 1
+        days: 1
+
+    runtime:
+        years: 1
+        months: 0
+        days: 0
+
+runspersub: 1
+restart_freq: 1
+
+stacksize: unlimited
+
+qsub_flags: -W umask=027
+
+postscript: -v PAYU_CURRENT_OUTPUT_DIR,PROJECT  -lstorage=${PBS_NCI_STORAGE} ./scripts/NetCDF-conversion/UM_conversion_job.sh
