@@ -1,10 +1,9 @@
-mio_v4
+esm_b21_wom
 0001 01 01 0 0 0
 ## output files
  "ocean_month",           1,  "months", 1, "days", "time",
  "ocean_year",            1,  "years" , 1, "days", "time",
  "ocean_scalar",          1,  "months", 1, "days", "time",
- "ocean_bgc_year",        1,  "years" , 1, "days", "time"
 #
 ## output variables
 #
@@ -135,61 +134,6 @@ mio_v4
  "ocean_model","bmf_u","bmf_u","ocean_year","all",.true.,"none",2
  "ocean_model","bmf_v","bmf_v","ocean_year","all",.true.,"none",2
 #
-# bgc fields
-"ocean_model","no3","no3",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","phy","phy",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","o2","o2",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","det","det",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","zoo","zoo",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","caco3","caco3",     "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","dic","dic",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","alk","alk",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","adic","adic",      "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","fe","fe",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","stf03","stf03",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","stf07","stf07",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","stf09","stf09",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","stf10","stf10",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","pco2","pco2",          "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","paco2","paco2",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","pprod_gross","pprod_gross",   "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","pprod_gross_2d","pprod_gross_2d",   "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","export_prod","export_prod",   "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","export_inorg","export_inorg",   "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","total_co2_flux","total_co2_flux","ocean_bgc_year","all",.true.,"none",2
-"ocean_model","total_aco2_flux","total_aco2_flux","ocean_bgc_year","all",.true.,"none",2
-"ocean_model","atm_co2","atm_co2",   "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","wnd","wnd",   "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","det_sediment","det_sediment",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","caco3_sediment","caco3_sediment",        "ocean_bgc_year","all",.true.,"none",2
-#
- "ocean_model","surface_no3","no3os_raw"  ,"ocean_bgc_year","all",.true.,"none",2
- "ocean_model","surface_phy","phynos_raw"  ,"ocean_bgc_year","all",.true.,"none",2
- "ocean_model","surface_alk","talkos_raw"  ,"ocean_bgc_year","all",.true.,"none",2
- "ocean_model","surface_dic","dissicnatos_raw"  ,"ocean_bgc_year","all",.true.,"none",2
- "ocean_model","surface_adic","dissicos_raw"  ,"ocean_bgc_year","all",.true.,"none",2
- "ocean_model","surface_o2","o2os_raw"  ,"ocean_bgc_year","all",.true.,"none",2
- "ocean_model","pprod_gross_2d","intpp_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","export_prod","epn100_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","export_inorg","eparag100_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","pco2","spco2nat_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","paco2","spco2_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","stf07","fgco2nat_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","stf09","fgco2_raw",   "ocean_bgc_year","all",.true.,"none",2
- "ocean_model","stf03","fgo2_raw",   "ocean_bgc_year","all",.true.,"none",2
-#
-"ocean_model","cfc_11","cfc11_raw" ,"ocean_bgc_year","all",.true.,"none",2
-"ocean_model","cfc_12","cfc12_raw" ,"ocean_bgc_year","all",.true.,"none",2
-"ocean_model","adic","dissic_raw",      "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","dic","dissicnat_raw",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","caco3","arag_raw",     "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","alk","talk_raw",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","o2","o2_raw",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","no3","no3_raw",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","fe","fe_raw",        "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","det","pon_raw",       "ocean_bgc_year","all",.true.,"none",2
-"ocean_model","phy","phyn_raw",       "ocean_bgc_year","all",.true.,"none",2
-
 #=============================================================================================
 #
 #==== This file can be used with diag_manager/v2.0a (or higher) ====
