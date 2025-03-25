@@ -8,11 +8,16 @@ laboratory: access-esm
 model: access
 
 # Modules for loading model executables
+# modules:
+#   use:
+#       - /g/data/vk83/modules
+#   load:
+#       - access-esm1p5/2024.05.1
 modules:
   use:
-      - /g/data/vk83/modules
+      - /g/data/vk83/prerelease/modules
   load:
-      - access-esm1p5/2024.05.1
+      - access-esm1p5/pr29-1
 
 submodels:
     - name: atmosphere
@@ -63,6 +68,8 @@ calendar:
         years: 1
         months: 0
         days: 0
+
+
 
 runspersub: 1
 restart_freq: 1
